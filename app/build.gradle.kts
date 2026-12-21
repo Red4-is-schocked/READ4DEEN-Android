@@ -16,7 +16,7 @@ android {
     defaultConfig {
         // Change this to your own unique id BEFORE the first upload to Google Play.
         // It can never be changed afterwards. "com.example.*" is rejected by Play.
-        applicationId = "com.read4deen.app"
+        applicationId = "com.red4.read4deen"
         minSdk = 26
         targetSdk = 36
         versionCode = 1
