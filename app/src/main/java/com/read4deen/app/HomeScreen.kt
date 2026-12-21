@@ -189,7 +189,7 @@ private fun Header(onSettings: () -> Unit, onRefresh: () -> Unit) {
                         },
                         onClick = {
                             menuOpen = false
-                            PrayerStore.setMethod(m.id)
+                            PrayerStore.chooseMethod(m.id)
                         },
                     )
                 }

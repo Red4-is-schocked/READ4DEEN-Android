@@ -167,7 +167,7 @@ object AppSettings {
         hasKey = apiKey.isNotEmpty()
     }
 
-    fun setTheme(value: AppTheme) {
+    fun chooseTheme(value: AppTheme) {
         theme = value
         Prefs.sp.edit().putString("appTheme", value.raw).apply()
     }

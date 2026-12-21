@@ -119,7 +119,7 @@ private fun AppearanceCard() {
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             for (option in AppTheme.entries) {
                 val selected = AppSettings.theme == option
-                OptionTile(selected, Modifier.weight(1f), 16, onClick = { AppSettings.setTheme(option) }) {
+                OptionTile(selected, Modifier.weight(1f), 16, onClick = { AppSettings.chooseTheme(option) }) {
                     Icon(option.icon, null, tint = if (selected) c.onGold else c.text, modifier = Modifier.size(22.dp))
                     Text(option.title, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = if (selected) c.onGold else c.text)
                 }

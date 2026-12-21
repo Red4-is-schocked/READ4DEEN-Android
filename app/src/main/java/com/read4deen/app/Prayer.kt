@@ -230,7 +230,7 @@ object PrayerStore {
         requestLocation()
     }
 
-    fun setMethod(id: Int) {
+    fun chooseMethod(id: Int) {
         method = id
         Prefs.sp.edit().putInt("prayerMethod", id).putBoolean("prayerMethodManual", true).apply()
         val loc = lastLocation
